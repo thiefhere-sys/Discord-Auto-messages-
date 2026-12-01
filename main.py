@@ -16,7 +16,7 @@ bot = commands.Bot(command_prefix="!", intents=intents)
 
 # Yahan aap jitne chahein utne messages ya links add kar sakte hain (4 se 6 ya zyada)
 LINKS_TO_SHARE = [
-    "https://discord.gg/ByS5WtsWT",
+    "https://discord.gg/jUSW8KY8A",
     "https://www.youtube.com/@IrshadCentral",
     "https://discord.gg/UuHUgkKCK",
     "https://t.me/mostyoutubeviews01",
