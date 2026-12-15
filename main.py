@@ -18,7 +18,7 @@ bot = commands.Bot(command_prefix="!", intents=intents)
 LINKS_TO_SHARE = [
     "https://discord.gg/MhgT2AYQ5",
     "https://www.youtube.com/@IrshadCentral",
-    "https://discord.gg/UuHUgkKCK",
+    "https://discord.gg/jUSW8KY8A",
     "https://t.me/mostyoutubeviews01",
     "https://www.youtube.com/live/Fv67YKRFugM?si=tqVM6z8HrvJl6ZKt",
     "https://www.facebook.com/share/1Dicxe9VC6/",
